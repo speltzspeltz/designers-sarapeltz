@@ -56,7 +56,7 @@ img{display:block;max-width:100%;height:auto}
 .note{display:flex;flex-direction:column;align-items:center;padding-top:28px;transform:rotate(6deg)}
 .note span{font-size:28px;line-height:1}
 .note svg{width:96px;height:44px;transform:scaleX(-1)}
-h1{margin-top:32px;line-height:1.12;font-weight:900}
+h1{margin-top:12px;line-height:1.12;font-weight:900}
 h1 .l1{display:block;font-size:clamp(2.4rem,5.2vw,4.5rem)}
 h1 .l2{display:block;max-width:60rem;margin:16px auto 0;font-size:clamp(1.9rem,4.2vw,3.5rem);text-wrap:balance}
 .when{margin-top:28px;font:700 20px Manrope,sans-serif;color:var(--primary)}
@@ -80,6 +80,12 @@ h1 .l2{display:block;max-width:60rem;margin:16px auto 0;font-size:clamp(1.9rem,4
 .pens{position:absolute;right:0;bottom:0;width:150px;height:300px;pointer-events:none}
 
 /* time */
+.hosts{background:var(--violet-deep);color:#fff;text-align:center;padding:14px 16px 16px}
+.hosts p{font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.9;margin:0 0 10px}
+.host-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 20px}
+.host-logos img{display:block;width:auto;height:auto}
+.h-catch{height:34px!important}.h-ally{height:20px!important}.h-juices{height:30px!important}
+@media(min-width:700px){.host-logos{gap:20px 40px}.h-catch{height:40px!important}.h-ally{height:24px!important}.h-juices{height:36px!important}}
 .time{padding:32px 24px}
 .time-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 48px;align-items:center}
 .time-row div{display:flex;gap:12px;align-items:center;font:800 22px Manrope,sans-serif}
@@ -276,12 +282,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </header>
 
 <!-- HERO -->
+<div class="hosts" role="note">
+  <p>Hosted by Miri Miller of Catch Branding, Design Ally and Marketing Juices</p>
+  <div class="host-logos">
+    <img src="assets/logo-catch-w.webp" alt="Catch Branding" class="h-catch" width="240" height="240">
+    <img src="assets/logo-design-ally-w.webp" alt="Design Ally" class="h-ally" width="861" height="189">
+    <img src="assets/logo-juices-w.webp" alt="Marketing Juices" class="h-juices" width="597" height="240">
+  </div>
+</div>
+
 <section class="hero lav center">
   <div class="who">
     <figure>
       <div class="frame"><img src="assets/sara.jpg" alt="Sara Peltz" width="560" height="560"></div>
       <img class="velvet" src="assets/velvet-shell.webp" alt="" width="240" height="236">
-      <figcaption>Sara Peltz<small>Creative Marketer</small></figcaption>
     </figure>
     <div class="note hand" aria-hidden="true">
       <svg viewBox="0 0 140 75"><defs><linearGradient id="ng" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0C4644"/><stop offset=".5" stop-color="#431B83"/><stop offset="1" stop-color="#C39DFB"/></linearGradient></defs><path d="M15 66C29 39 38 27 67 26S111 23 126 13M111 7Q123 8 129 13L117 25" fill="none" stroke="url(#ng)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -314,14 +328,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 </div>
 </div>
 <div class="ml-button-horizontal primary ">
-<button type="submit" class="primary">Sign me up →</button>
+<button type="submit" class="primary">Sign me up FREE →</button>
 <button disabled="disabled" style="display: none;" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Loading...</span></button>
 </div>
 </div>
 </div>
 <input type="hidden" name="ml-submit" value="1">
 <div class="ml-mobileButton-horizontal">
-<button type="submit" class="primary">Sign me up →</button>
+<button type="submit" class="primary">Sign me up FREE →</button>
 <button disabled="disabled" style="display: none;" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Loading...</span></button>
 </div>
 <input type="hidden" name="anticsrf" value="true">
@@ -382,9 +396,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
     <h2 id="c-title">What we'll cover</h2>
     <p class="lede">The 3 basic pillars of strong copy. Then we put them to work on the pieces clients ask for most: ads and brochures.</p>
     <ul class="grid">
-      <li class="q big"><span class="num">1</span><h3>The groundwork</h3><p>What needs doing before you even start.</p></li>
-      <li class="q big"><span class="num">2</span><h3>The frameworks</h3><p>The ones you'll select and fill out.</p></li>
-      <li class="q big"><span class="num">3</span><h3>The devices</h3><p>The ones you'll sprinkle in.</p></li>
+      <li class="q big"><span class="num">1</span><h3>The groundwork</h3><p>The prep you do before writing a word. This is what'll make your words deeply resonate with the people you want as customers.</p></li>
+      <li class="q big"><span class="num">2</span><h3>The frameworks</h3><p>Fill-in-the-section structures for ads and brochures, so you're on the right track from the moment you start.</p></li>
+      <li class="q big"><span class="num">3</span><h3>The devices</h3><p>Important touches that grab the reader's attention and keep them reading until the end.</p></li>
     </ul>
     <div class="btn-row"><a class="btn" href="#signup">Save my seat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
     <img class="felt" src="assets/felt-desk.webp" alt="">
