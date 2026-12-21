@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copywriting for designers</title>
+<meta name="claude:search" content="A workshop sign-up page for designers who want to write strong copy. It covers the 3 pillars of strong copy and how to write brochures. Lavender and teal bands, a tilted portrait, numbered topic cards and a sign-up area, in the style of a playful landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400&family=Manrope:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--ink:#0B0E14;--primary:#7C52E0;--teal:#1A9994;--teal-deep:#0C4644;--violet:#431B83;--violet-deep:#341566;--peri:#C39DFB;
+--lav:#DBC4FD;--lav-ink:#27104C;--lav-mute:#4A3480;--tl:#ADEBE9;--tl-ink:#0A3D3B;--tl-mute:#1F5552;
+--grad:linear-gradient(95deg,var(--violet) 0%,var(--peri) 50%,var(--teal) 100%);
+--grad-deep:linear-gradient(95deg,var(--violet-deep),var(--violet) 55%,var(--teal-deep));
+--shadow-soft:0 20px 60px -20px rgb(67 27 131/.45);--shadow-card:0 12px 40px -16px rgb(0 0 0/.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:18px/1.6 Inter,system-ui,sans-serif;color:var(--lav-ink);background:var(--lav);overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.025em;margin:0}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+.band{padding:48px 20px}
+.lav{background:var(--lav);color:var(--lav-ink);--mute:var(--lav-mute)}
+.tl{background:var(--tl);color:var(--tl-ink);--mute:var(--tl-mute)}
+.wrap{max-width:1152px;margin-inline:auto}
+.read{max-width:896px;margin-inline:auto}
+.center{text-align:center}
+.grad-deep{padding-bottom:.15em;margin-bottom:-.15em;background:var(--grad-deep);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hand{font-family:Caveat,cursive;font-weight:400}
+.todo{display:inline-block;border:2px dashed var(--primary);border-radius:12px;padding:2px 12px;color:var(--primary);background:rgb(255 255 255/.55);font-weight:700}
+.btn-row{position:relative;z-index:1;display:flex;justify-content:center;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:16px 32px;background:var(--grad);color:#fff;font:800 16px/1.2 Manrope,sans-serif;text-decoration:none;box-shadow:var(--shadow-card);text-shadow:0 1px 2px rgb(52 21 102/.45);text-align:center}
+.btn:hover{opacity:.9}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--violet-deep);outline-offset:4px}
+.btn svg{flex:none}
+
+/* sticky */
+.sticky{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px;background:rgb(219 196 253/.85);backdrop-filter:blur(10px);border-bottom:1px solid rgb(39 16 76/.12);transform:translateY(-100%);transition:transform .35s}
+.sticky.on{transform:none}
+.logo{font:800 18px Manrope,sans-serif;color:var(--lav-ink);text-decoration:none}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sticky .btn{padding:10px 20px;font-size:14px;box-shadow:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:40px 16px 24px}
+.hero::after{content:"";position:absolute;right:-96px;top:96px;width:320px;height:320px;border-radius:50%;background:rgb(26 153 148/.35);filter:blur(64px);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.who{display:flex;justify-content:center;align-items:flex-start;gap:12px}
+.who figure{margin:0;width:150px;position:relative}
+.velvet{position:absolute;top:-22px;left:-34px;width:72px;height:auto;transform:rotate(-12deg);filter:drop-shadow(0 6px 8px rgb(52 21 102/.3));z-index:2}
+.frame{border-radius:40px;background:var(--grad);padding:6px;box-shadow:var(--shadow-soft);transform:rotate(-3deg)}
+.frame img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:35px}
+.who figcaption{margin-top:16px;font:700 18px Manrope,sans-serif}
+.who figcaption small{display:block;font:500 15px Inter,sans-serif;color:var(--mute)}
+.note{display:flex;flex-direction:column;align-items:center;padding-top:28px;transform:rotate(6deg)}
+.note span{font-size:28px;line-height:1}
+.note svg{width:96px;height:44px;transform:scaleX(-1)}
+h1{margin-top:32px;line-height:1.12;font-weight:900}
+h1 .l1{display:block;font-size:clamp(2.4rem,5.2vw,4.5rem)}
+h1 .l2{display:block;max-width:60rem;margin:16px auto 0;font-size:clamp(1.9rem,4.2vw,3.5rem);text-wrap:balance}
+.when{margin-top:28px;font:700 20px Manrope,sans-serif;color:var(--primary)}
+.signup{max-width:900px;margin:32px auto 16px}
+.form-slot{border:2px dashed var(--primary);border-radius:32px;background:rgb(255 255 255/.6);padding:28px 24px;color:var(--lav-mute);font-size:16px}
+.form-slot b{display:block;font:800 20px Manrope,sans-serif;color:var(--lav-ink);margin-bottom:4px}
+.consent{display:flex;gap:12px;align-items:flex-start;max-width:42rem;margin:12px auto 0;text-align:left;font-size:16px;cursor:pointer}
+.consent input{width:20px;height:20px;margin-top:4px;accent-color:var(--violet);flex:none}
+
+/* purple */
+.purple{position:relative;overflow:hidden;background:var(--violet-deep);color:var(--peri);padding:48px 24px}
+.purple h2{font-size:30px;line-height:1.15;max-width:48rem}
+.purple p{margin-top:24px;font-size:20px;max-width:46rem}
+.purple strong{color:#fff;font-weight:800}
+.what{margin:24px 0 0;padding:0;list-style:none;max-width:46rem;font-size:20px}
+.what li{position:relative;padding-left:32px;margin-top:12px}
+.what li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.purple .kicker{font:800 24px Manrope,sans-serif;color:var(--peri)}
+.purple .btn-row{justify-content:flex-start}
+.purple .inner{padding-bottom:300px}
+.pens{position:absolute;right:0;bottom:0;width:150px;height:300px;pointer-events:none}
+
+/* time */
+.time{padding:32px 24px}
+.time-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 48px;align-items:center}
+.time-row div{display:flex;gap:12px;align-items:center;font:800 22px Manrope,sans-serif}
+.time-row svg{color:var(--primary);flex:none}
+.time .sub{margin-top:16px;color:var(--mute);font-size:17px}
+.cheat{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;max-width:56rem;margin:32px auto 0;padding:0 20px;color:var(--lav-ink)}
+.cheat::before{content:"";position:absolute;inset:32px 0;border-radius:32px;background:var(--lav)}
+.cheat p{position:relative;font:700 18px/1.35 Manrope,sans-serif;text-align:left}
+.cheat p em{font-style:normal;color:var(--primary)}
+.paper{position:relative;width:112px;padding:12px 0}
+.paper .back{position:absolute;inset:16px 0 8px;transform:translateX(8px) rotate(6deg);border-radius:8px;background:rgb(195 157 251/.55)}
+.paper .sheet{position:relative;transform:rotate(-6deg);overflow:hidden;border-radius:8px;background:#fff;padding:14px 12px 10px;box-shadow:var(--shadow-card)}
+.sheet::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:var(--grad)}
+.sheet h4{margin:2px 0 0;font:900 12px/1.1 Manrope,sans-serif;color:var(--primary)}
+.sheet .rule{width:32px;height:4px;border-radius:4px;background:var(--teal);margin:8px 0}
+.sheet .blk{border-radius:8px;background:rgb(219 196 253/.6);padding:5px;margin-top:6px}
+.sheet .blk i{display:block;height:4px;border-radius:4px;background:rgb(124 82 224/.2);margin-top:3px}
+.sheet .blk i:first-child{width:75%;background:rgb(124 82 224/.45);margin:0}
+
+/* cover card */
+.card{position:relative;overflow:hidden;border-radius:40px;background:#fff;padding:32px 24px;box-shadow:var(--shadow-card)}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--grad)}
+.card h2{color:var(--primary);font-size:30px;font-weight:900;text-align:center}
+.card .lede{text-align:center;color:var(--lav-mute);margin:12px auto 0;max-width:40rem}
+.grid{position:relative;z-index:1;list-style:none;padding:0;margin:32px 0 0;display:grid;gap:20px}
+.q{border-radius:32px;background:rgb(219 196 253/.45);padding:24px}
+.num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;font:800 16px Manrope,sans-serif;margin-bottom:16px}
+.q h3{font-size:22px;line-height:1.2}
+.q p{margin-top:8px;font:600 17px/1.55 Manrope,sans-serif;color:var(--lav-mute)}
+.q.big{background:var(--lav)}
+.q.wide{display:flex;flex-direction:column;justify-content:center}
+.felt{display:block;width:115%;max-width:none;height:auto;margin:-110px -24px -32px auto;position:relative;z-index:0}
+.subhead{margin-top:48px;text-align:center;font-size:24px;color:var(--lav-ink)}
+
+/* walk away */
+.walk{position:relative;overflow:hidden}.walk .read{position:relative;z-index:1}
+.bgshells img{position:absolute;height:auto;opacity:.22;pointer-events:none}
+.walk h2{font-size:30px;font-weight:900}
+.walk .big{margin-top:28px;font:600 24px/1.45 Manrope,sans-serif}
+.walk .big b{font-weight:900;color:var(--primary)}
+.walk .small{margin:20px auto 0;max-width:46rem;font-size:20px;color:var(--mute)}
+
+/* about */
+.about{display:grid;gap:28px;align-items:center}
+.about .frame{width:220px;margin-inline:auto;transform:rotate(3deg)}
+.about h2{font-size:30px;font-weight:900}
+.about .role{margin-top:6px;font:700 18px Manrope,sans-serif;color:var(--primary)}
+.about p.b{margin-top:16px;color:var(--lav-mute)}
+
+footer{padding:40px 20px;border-top:1px solid rgb(39 16 76/.12);background:var(--lav)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;font-size:14px;color:var(--lav-mute)}
+
+@media(min-width:768px){
+ body{font-size:20px}
+ .band,.purple{padding-block:64px}
+ .hero{padding:56px 24px 32px}
+ .who{gap:24px}.who figure{width:176px}.velvet{width:96px;top:-30px;left:-46px}
+ .note span{font-size:32px}.note svg{width:140px;height:64px}
+ .when{font-size:24px}
+ .purple h2,.card h2,.walk h2,.about h2{font-size:48px}
+ .purple{padding-inline:48px}.purple .inner{padding:0 220px 0 0}
+ .purple p,.what{font-size:24px}.purple .kicker{font-size:30px}
+ .pens{top:0;height:100%;width:340px;right:24px}
+ .time{padding-block:40px}.time-row div{font-size:28px}
+ .cheat{gap:40px;padding:0 48px}.cheat::before{inset:40px 0}.cheat p{font-size:24px}.paper{width:176px}
+ .sheet h4{font-size:16px}
+ .card{padding:48px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+ .felt{width:820px;margin:-400px -48px -48px auto}
+ .walk .big{font-size:30px}.walk .small{font-size:24px}
+ .about{grid-template-columns:auto minmax(0,1fr);gap:56px}
+ .about .frame{width:256px}
+ .btn{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+<style type="text/css">
+.ml-form-embedSubmitLoad{display:inline-block;width:20px;height:20px}
+.g-recaptcha{transform:scale(1);-webkit-transform:scale(1);transform-origin:0 0;-webkit-transform-origin:0 0;height:;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.ml-form-embedSubmitLoad:after{content:" ";display:block;width:11px;height:11px;margin:1px;border-radius:50%;border:4px solid #fff;border-color:#ffffff #ffffff #ffffff transparent;animation:ml-form-embedSubmitLoad 1.2s linear infinite}
+@keyframes ml-form-embedSubmitLoad{0%{transform:rotate(0deg)}100%{transform:rotate(360deg)}}
+#mlb2-50208048.ml-form-embedContainer{box-sizing:border-box;display:table;margin:0 auto;position:static;width:100% !important}
+#mlb2-50208048.ml-form-embedContainer h4,#mlb2-50208048.ml-form-embedContainer p,#mlb2-50208048.ml-form-embedContainer span,#mlb2-50208048.ml-form-embedContainer button{text-transform:none !important;letter-spacing:normal !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper{background-color:transparent;border-width:0px;border-color:transparent;border-radius:4px;border-style:solid;box-sizing:border-box;display:inline-block !important;margin:0;padding:0;position:relative}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper.embedPopup,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper.embedDefault{width:900px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper.embedForm{max-width:900px;width:100%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-align-left{text-align:left}
+#mlb2-50208048.ml-form-embedContainer .ml-form-align-center{text-align:center}
+#mlb2-50208048.ml-form-embedContainer .ml-form-align-default{display:table-cell !important;vertical-align:middle !important;text-align:center !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-align-right{text-align:right}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedHeader img{border-top-left-radius:4px;border-top-right-radius:4px;height:auto;margin:0 auto !important;max-width:100%;width:undefinedpx}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody{padding:20px 20px 0 20px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody.ml-form-embedBodyHorizontal{padding-bottom:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent{text-align:left;margin:0 0 20px 0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent h4,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4{color:#000000;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:30px;font-weight:400;margin:0 0 10px 0;text-align:left;word-break:break-word}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p{color:#000000;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px;font-weight:400;line-height:20px;margin:0 0 10px 0;text-align:left}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ul,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ul,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol{color:#000000;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol{list-style-type:lower-alpha}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent ol ol ol,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent ol ol ol{list-style-type:lower-roman}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p a,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p a{color:#000000;text-decoration:underline}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group{text-align:left!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-block-form .ml-field-group label{margin-bottom:5px;color:#333333;font-size:14px;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-weight:bold;font-style:normal;text-decoration:none;;display:inline-block;line-height:20px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedContent p:last-child,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p:last-child{margin:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody form{margin:0;width:100%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow{margin:0 0 20px 0;width:100%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow{float:left}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm{margin:0;padding:0 0 20px 0;width:100%;height:auto;float:left}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow{margin:0 0 10px 0;width:100%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-last-item{margin:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow.ml-formfieldHorizintal{margin:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input{background-color:#ffffff !important;color:#333333 !important;border-color:transparent;border-radius:25px !important;border-style:solid !important;border-width:1px !important;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px !important;height:auto;line-height:21px !important;margin-bottom:0;margin-top:0;margin-left:0;margin-right:0;padding:10px 10px !important;width:100% !important;box-sizing:border-box !important;max-width:100% !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-webkit-input-placeholder,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-webkit-input-placeholder{color:#333333}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input::-moz-placeholder,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input::-moz-placeholder{color:#333333}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-ms-input-placeholder,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-ms-input-placeholder{color:#333333}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input:-moz-placeholder,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input:-moz-placeholder{color:#333333}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow textarea,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow textarea{background-color:#ffffff !important;color:#333333 !important;border-color:transparent;border-radius:25px !important;border-style:solid !important;border-width:1px !important;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px !important;height:auto;line-height:21px !important;margin-bottom:0;margin-top:0;padding:10px 10px !important;width:100% !important;box-sizing:border-box !important;max-width:100% !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before{border-color:transparent!important;background-color:#ffffff!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow input.custom-control-input[type="checkbox"]{box-sizing:border-box;padding:0;position:absolute;z-index:-1;opacity:0;margin-top:5px;margin-left:-1.5rem;overflow:visible}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before{border-radius:4px!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::after{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3e%3cpath fill='%23fff' d='M6.564.75l-3.59 3.612-1.538-1.55L0 4.26 2.974 7.25 8 2.193z'/%3e%3c/svg%3e")}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::after{background-image:url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23fff'/%3e%3c/svg%3e")}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input:checked~.custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input:checked~.custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input:checked~.custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox input[type=checkbox]:checked~.label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox input[type=checkbox]:checked~.label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type=checkbox]:checked~.label-description::before{border-color:#000000!important;background-color:#000000!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label::after{top:2px;box-sizing:border-box}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after{top:0px!important;box-sizing:border-box!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after{top:0px!important;box-sizing:border-box!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after{top:0px!important;box-sizing:border-box!important;position:absolute;left:-1.5rem;display:block;width:1rem;height:1rem;content:""}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before{top:0px!important;box-sizing:border-box!important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::before{position:absolute;top:4px;left:-1.5rem;display:block;width:16px;height:16px;pointer-events:none;content:"";background-color:#ffffff;border:#adb5bd solid 1px;border-radius:50%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-control-label::after{position:absolute;top:2px!important;left:-1.5rem;display:block;width:1rem;height:1rem;content:""}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::before,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::before{position:absolute;top:4px;left:-1.5rem;display:block;width:16px;height:16px;pointer-events:none;content:"";background-color:#ffffff;border:#adb5bd solid 1px;border-radius:50%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after{position:absolute;top:0px!important;left:-1.5rem;display:block;width:1rem;height:1rem;content:""}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after{position:absolute;top:0px!important;left:-1.5rem;display:block;width:1rem;height:1rem;content:""}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-radio .custom-control-label::after{background:no-repeat 50%/50% 50%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .custom-checkbox .custom-control-label::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedPermissions .ml-form-embedPermissionsOptionsCheckbox .label-description::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-interestGroupsRow .ml-form-interestGroupsRowCheckbox .label-description::after,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description::after{background:no-repeat 50%/50% 50%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-control,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-control{position:relative;display:block;min-height:1.5rem;padding-left:1.5rem}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-input,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-input,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-input,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-input{position:absolute;z-index:-1;opacity:0;box-sizing:border-box;padding:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-radio .custom-control-label,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-radio .custom-control-label,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-checkbox .custom-control-label,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-checkbox .custom-control-label{color:#000000;font-size:12px!important;font-family:'Open Sans',Arial,Helvetica,sans-serif;line-height:22px;margin-bottom:0;position:relative;vertical-align:top;font-style:normal;font-weight:700}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-fieldRow .custom-select,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow .custom-select{background-color:#ffffff !important;color:#333333 !important;border-color:transparent;border-radius:25px !important;border-style:solid !important;border-width:1px !important;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px !important;line-height:20px !important;margin-bottom:0;margin-top:0;padding:10px 28px 10px 12px !important;width:100% !important;box-sizing:border-box !important;max-width:100% !important;height:auto;display:inline-block;vertical-align:middle;background:url('https://assets.mlcdn.com/ml/images/default/dropdown.svg') no-repeat right .75rem center/8px 10px;-webkit-appearance:none;-moz-appearance:none;appearance:none}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow{height:auto;width:100%;float:left}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal{width:70%;float:left}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal{width:30%;float:left}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-button-horizontal.labelsOn{padding-top:25px}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields{box-sizing:border-box;float:left;padding-right:10px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow input{background-color:#ffffff;color:#333333;border-color:transparent;border-radius:25px;border-style:solid;border-width:1px;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;margin-bottom:0;margin-top:0;padding:10px 10px;width:100%;box-sizing:border-box;overflow-y:initial}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button{background-color:#25999B !important;border-color:#25999B;border-style:solid;border-width:1px;border-radius:25px;box-shadow:none;color:#ffffff !important;cursor:pointer;font-family:'Montserrat',sans-serif;font-size:20px !important;font-weight:700;line-height:20px;margin:0 !important;padding:10px !important;width:100%;height:auto}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-horizontalRow button:hover{background-color:#532B92 !important;border-color:#532B92 !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow input[type="checkbox"]{box-sizing:border-box;padding:0;position:absolute;z-index:-1;opacity:0;margin-top:5px;margin-left:-1.5rem;overflow:visible}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow .label-description{color:#000000;display:block;font-family:'Open Sans',Arial,Helvetica,sans-serif;font-size:12px;text-align:left;margin-bottom:0;position:relative;vertical-align:top}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label{font-weight:normal;margin:0;padding:0;position:relative;display:block;min-height:24px;padding-left:24px}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label a{color:#000000;text-decoration:underline}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p{color:#000000 !important;font-family:'Open Sans',Arial,Helvetica,sans-serif !important;font-size:12px !important;font-weight:normal !important;line-height:18px !important;padding:0 !important;margin:0 5px 0 0 !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow label p:last-child{margin:0}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit{margin:0 0 20px 0;float:left;width:100%}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button{background-color:#25999B !important;border:none !important;border-radius:25px !important;box-shadow:none !important;color:#ffffff !important;cursor:pointer;font-family:'Montserrat',sans-serif !important;font-size:20px !important;font-weight:700 !important;line-height:21px !important;height:auto;padding:10px !important;width:100% !important;box-sizing:border-box !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button.loading{display:none}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-embedSubmit button:hover{background-color:#532B92 !important}
+.ml-subscribe-close{width:30px;height:30px;background:url('https://assets.mlcdn.com/ml/images/default/modal_close.png') no-repeat;background-size:30px;cursor:pointer;margin-top:-10px;margin-right:-10px;position:absolute;top:0;right:0}
+.ml-error input,.ml-error textarea,.ml-error select{border-color:red!important}
+.ml-error .custom-checkbox-radio-list{border:1px solid red !important;border-radius:4px;padding:10px}
+.ml-error .label-description,.ml-error .label-description p,.ml-error .label-description p a,.ml-error label:first-child{color:#ff0000 !important}
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p,#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-checkboxRow.ml-error .label-description p:first-letter{color:#ff0000 !important}
+@media only screen and (max-width:900px){
+.ml-form-embedWrapper.embedDefault,.ml-form-embedWrapper.embedPopup{width:100%!important}
+.ml-form-formContent.horozintalForm{float:left!important}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow{height:auto!important;width:100%!important;float:left!important}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal{width:100%!important}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div{padding-right:0px!important;padding-bottom:10px}
+.ml-form-formContent.horozintalForm .ml-button-horizontal{width:100%!important}
+.ml-form-formContent.horozintalForm .ml-button-horizontal.labelsOn{padding-top:0px!important}
+}
+</style>
+<style type="text/css">
+.ml-mobileButton-horizontal{display:none}
+#mlb2-50208048 .ml-mobileButton-horizontal button{background-color:#25999B !important;border-color:#25999B !important;border-style:solid !important;border-width:1px !important;border-radius:25px !important;box-shadow:none !important;color:#ffffff !important;cursor:pointer;font-family:'Montserrat',sans-serif !important;font-size:14px !important;font-weight:700 !important;line-height:20px !important;padding:10px !important;width:100% !important}
+@media only screen and (max-width:900px){
+#mlb2-50208048.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody .ml-form-formContent.horozintalForm{padding:0 0 10px 0 !important}
+.ml-hide-horizontal{display:none !important}
+.ml-form-formContent.horozintalForm .ml-button-horizontal{display:none!important}
+.ml-mobileButton-horizontal{display:inline-block !important;margin-bottom:20px;width:100%}
+.ml-form-formContent.horozintalForm .ml-form-horizontalRow .ml-input-horizontal > div{padding-bottom:0px !important}
+}
+</style>
+<style type="text/css">
+@media only screen and (max-width:900px){.ml-form-formContent.horozintalForm .ml-form-horizontalRow .horizontal-fields{margin-bottom:10px !important;width:100% !important}}
+</style>
+<style>#mlb2-50208048 .ml-form-embedBody{padding:20px 0 0!important}</style>
+</head>
+<body id="top">
+
+<header class="sticky" id="sticky" aria-hidden="true">
+  <a class="logo" href="#top" tabindex="-1">sara <span>peltz</span></a>
+  <a class="btn" href="#signup" tabindex="-1">Save my seat</a>
+</header>
+
+<!-- HERO -->
+<section class="hero lav center">
+  <div class="who">
+    <figure>
+      <div class="frame"><img src="assets/sara.jpg" alt="Sara Peltz" width="560" height="560"></div>
+      <img class="velvet" src="assets/velvet-shell.webp" alt="" width="240" height="236">
+      <figcaption>Sara Peltz<small>Creative Marketer</small></figcaption>
+    </figure>
+    <div class="note hand" aria-hidden="true">
+      <svg viewBox="0 0 140 75"><defs><linearGradient id="ng" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0C4644"/><stop offset=".5" stop-color="#431B83"/><stop offset="1" stop-color="#C39DFB"/></linearGradient></defs><path d="M15 66C29 39 38 27 67 26S111 23 126 13M111 7Q123 8 129 13L117 25" fill="none" stroke="url(#ng)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="grad-deep">for designers<br>only</span>
+    </div>
+  </div>
+  <h1>
+    <span class="l1 grad-deep">Copywriting for designers:</span>
+    <span class="l2">Make the words work as hard as your stunning graphics do.</span>
+  </h1>
+  <p class="when">This Thursday · 24 December</p>
+  <div class="signup" id="signup">
+    <div id="mlb2-50208048" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-50208048">
+<div class="ml-form-align-center ">
+<div class="ml-form-embedWrapper embedForm">
+<div class="ml-form-embedBody ml-form-embedBodyHorizontal row-form">
+<div class="ml-form-embedContent" style="margin-bottom: 0px; "></div>
+<form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/1539684/forms/207466959021803281/subscribe" data-code="" method="post" target="_blank">
+<div class="ml-form-formContent horozintalForm">
+<div class="ml-form-horizontalRow">
+<div class="ml-input-horizontal">
+<div style="width: 50%;" class="horizontal-fields">
+<div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+<input type="email" class="form-control" id="ml-email" data-inputmask="" name="fields[email]" placeholder="Email" autocomplete="email">
+</div>
+</div><div style="width: 50%;" class="horizontal-fields">
+<div class="ml-field-group ml-field-name">
+<input type="text" class="form-control" id="ml-name" data-inputmask="" name="fields[name]" placeholder="Name" autocomplete="given-name">
+</div>
+</div>
+</div>
+<div class="ml-button-horizontal primary ">
+<button type="submit" class="primary">Sign me up →</button>
+<button disabled="disabled" style="display: none;" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Loading...</span></button>
+</div>
+</div>
+</div>
+<input type="hidden" name="ml-submit" value="1">
+<div class="ml-mobileButton-horizontal">
+<button type="submit" class="primary">Sign me up →</button>
+<button disabled="disabled" style="display: none;" type="button" class="loading"><div class="ml-form-embedSubmitLoad"></div><span class="sr-only">Loading...</span></button>
+</div>
+<input type="hidden" name="anticsrf" value="true">
+</form>
+</div>
+<div class="ml-form-successBody row-success" style="display: none">
+<div class="ml-form-successContent">
+<h4>Thank you!</h4>
+<p>Yay! You're in. Now go and check your inbox for instructions how to access. If you find the email in promotions or Spam, drag it into your inbox.</p>
+<p><br></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+    <label class="consent"><input type="checkbox" id="consent"><span>I agree to hear from Sara, and I know I can unsub whenever I feel like it.</span></label>
+  </div>
+</section>
+
+<!-- PURPLE EMPHASIS -->
+<section class="purple" aria-labelledby="p-title">
+  <div class="wrap inner">
+    <h2 id="p-title">From my outsider understanding, this is what happens.</h2>
+    <ul class="what">
+      <li>You're asked to "just write the words".</li>
+      <li>The client gives you AI words.</li>
+      <li>The client gives you words that sound basic, horrible, salesy or unsophisticated.</li>
+    </ul>
+    <div class="btn-row" style="margin-top:24px"><a class="btn" href="#signup">Sound familiar? Save my seat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+    <p>So you write the words yourself, and you do a pretty good job. But it's always a bit of a push, because you're starting from scratch each time.</p>
+    <p>When you team up with a copywriter, the copy is sometimes too long and you need to clip it. It would be nice to know what's safe to cut.</p>
+    <p class="kicker" style="margin-top:32px">This workshop gives you the copywriting basics to write good ad and brochure copy.</p>
+    <p>So you can <strong>prompt AI better</strong> than you do now, offer copy as a <strong>low-cost paid add-on</strong> (one hour won't make you a copywriter!), and just do a better job for the people you serve :)</p>
+    <div class="btn-row"><a class="btn" href="#signup">Join the workshop <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+  </div>
+  <svg class="pens" viewBox="0 0 300 900" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><path d="M70 30C130 110 10 190 70 270S130 430 70 510 10 670 70 750 130 850 80 880" pathLength="1000" fill="none" stroke="#ADEBE9" stroke-width="5" stroke-linecap="round" stroke-dasharray="1000 1000" stroke-dashoffset="1000" opacity=".9"><animate attributeName="stroke-dashoffset" values="1000;0;0;-1000;-1000" keyTimes="0;.4;.5;.9;1" dur="12s" begin="0s" repeatCount="indefinite"/></path><g opacity="0"><g transform="rotate(-40)"><path d="M0 0L12-5V5Z" fill="#f4ecff"/><path d="M0 0L5-2V2Z" fill="#27104C"/><rect x="12" y="-6" width="74" height="12" rx="3" fill="#1A9994"/><rect x="62" y="-7" width="26" height="14" rx="4" fill="#0C4644"/><rect x="66" y="-10" width="18" height="3" rx="1.5" fill="#0C4644"/></g><animateMotion path="M70 30C130 110 10 190 70 270S130 430 70 510 10 670 70 750 130 850 80 880" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.43;.46;1" calcMode="linear" dur="12s" begin="0s" repeatCount="indefinite"/></g><g opacity="0"><g transform="rotate(-15)"><ellipse cx="2" cy="1" rx="20" ry="4" fill="#12052a" opacity=".35"/><image href="assets/shell-12.webp" x="-25" y="-54" width="50" height="58"/></g><animateMotion path="M70 30C130 110 10 190 70 270S130 430 70 510 10 670 70 750 130 850 80 880" keyPoints="0;0;1;1" keyTimes="0;.5;.9;1" calcMode="linear" dur="12s" begin="0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.46;.49;.91;.94;1" calcMode="linear" dur="12s" begin="0s" repeatCount="indefinite"/></g><path d="M160 870C100 790 220 710 160 630S100 470 160 390 220 230 160 150 100 50 150 20" pathLength="1000" fill="none" stroke="#C39DFB" stroke-width="5" stroke-linecap="round" stroke-dasharray="1000 1000" stroke-dashoffset="1000" opacity=".9"><animate attributeName="stroke-dashoffset" values="1000;0;0;-1000;-1000" keyTimes="0;.4;.5;.9;1" dur="14s" begin="-4s" repeatCount="indefinite"/></path><g opacity="0"><g transform="rotate(-40)"><path d="M0 0L12-5V5Z" fill="#f4ecff"/><path d="M0 0L5-2V2Z" fill="#27104C"/><rect x="12" y="-6" width="74" height="12" rx="3" fill="#7C52E0"/><rect x="62" y="-7" width="26" height="14" rx="4" fill="#341566"/><rect x="66" y="-10" width="18" height="3" rx="1.5" fill="#341566"/></g><animateMotion path="M160 870C100 790 220 710 160 630S100 470 160 390 220 230 160 150 100 50 150 20" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="14s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.43;.46;1" calcMode="linear" dur="14s" begin="-4s" repeatCount="indefinite"/></g><g opacity="0"><g transform="rotate(-10)"><ellipse cx="2" cy="1" rx="22" ry="4" fill="#12052a" opacity=".35"/><image href="assets/shell-22.webp" x="-28" y="-54" width="55" height="58"/></g><animateMotion path="M160 870C100 790 220 710 160 630S100 470 160 390 220 230 160 150 100 50 150 20" keyPoints="0;0;1;1" keyTimes="0;.5;.9;1" calcMode="linear" dur="14s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.46;.49;.91;.94;1" calcMode="linear" dur="14s" begin="-4s" repeatCount="indefinite"/></g><path d="M245 40C285 130 205 200 245 290S285 450 245 540 205 700 245 790 285 860 250 885" pathLength="1000" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="1000 1000" stroke-dashoffset="1000" opacity=".9"><animate attributeName="stroke-dashoffset" values="1000;0;0;-1000;-1000" keyTimes="0;.4;.5;.9;1" dur="13s" begin="-8s" repeatCount="indefinite"/></path><g opacity="0"><g transform="rotate(-40)"><path d="M0 0L12-5V5Z" fill="#f4ecff"/><path d="M0 0L5-2V2Z" fill="#27104C"/><rect x="12" y="-6" width="74" height="12" rx="3" fill="#2B989C"/><rect x="62" y="-7" width="26" height="14" rx="4" fill="#0A3D3B"/><rect x="66" y="-10" width="18" height="3" rx="1.5" fill="#0A3D3B"/></g><animateMotion path="M245 40C285 130 205 200 245 290S285 450 245 540 205 700 245 790 285 860 250 885" keyPoints="0;1;1" keyTimes="0;.4;1" calcMode="linear" dur="13s" begin="-8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.43;.46;1" calcMode="linear" dur="13s" begin="-8s" repeatCount="indefinite"/></g><g opacity="0"><g transform="rotate(-8)"><ellipse cx="2" cy="1" rx="26" ry="4" fill="#12052a" opacity=".35"/><image href="assets/shell-23.webp" x="-33" y="-48" width="66" height="52"/></g><animateMotion path="M245 40C285 130 205 200 245 290S285 450 245 540 205 700 245 790 285 860 250 885" keyPoints="0;0;1;1" keyTimes="0;.5;.9;1" calcMode="linear" dur="13s" begin="-8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.46;.49;.91;.94;1" calcMode="linear" dur="13s" begin="-8s" repeatCount="indefinite"/></g></svg>
+</section>
+
+<!-- TIME -->
+<section class="time tl center" aria-labelledby="t-title">
+  <div class="time-row">
+    <div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><h2 id="t-title" style="font:inherit">Thursday · 24 December</h2></div>
+    <div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span>10.00PM Israel · 8.00PM UK · 3.00PM US Eastern</span></div>
+  </div>
+  <div class="cheat">
+    <p>Plus a <em>1-page cheatsheet</em> of the 3 pillars, to keep beside your screen.</p>
+    <div class="paper" role="img" aria-label="Preview of the one-page cheatsheet">
+      <div class="back"></div>
+      <div class="sheet"><h4>Strong copy</h4><div class="rule"></div><div class="blk"><i></i><i></i></div><div class="blk"><i></i><i></i></div><div class="blk"><i></i><i></i></div></div>
+    </div>
+  </div>
+  <div class="btn-row" style="margin-top:28px"><a class="btn" href="#signup">Get the workshop + cheatsheet <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+</section>
+
+<!-- WHAT WE COVER -->
+<section class="band lav" aria-labelledby="c-title">
+  <div class="wrap card">
+    <h2 id="c-title">What we'll cover</h2>
+    <p class="lede">The 3 basic pillars of strong copy. Then we put them to work on the pieces clients ask for most: ads and brochures.</p>
+    <ul class="grid">
+      <li class="q big"><span class="num">1</span><h3>The groundwork</h3><p>What needs doing before you even start.</p></li>
+      <li class="q big"><span class="num">2</span><h3>The frameworks</h3><p>The ones you'll select and fill out.</p></li>
+      <li class="q big"><span class="num">3</span><h3>The devices</h3><p>The ones you'll sprinkle in.</p></li>
+    </ul>
+    <div class="btn-row"><a class="btn" href="#signup">Save my seat <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+    <img class="felt" src="assets/felt-desk.webp" alt="">
+  </div>
+</section>
+
+<!-- WALK AWAY -->
+<section class="band tl walk center" aria-labelledby="w-title">
+  <div class="bgshells" aria-hidden="true"><img src="assets/shell-09.webp" alt="" style="left:4%;top:10%;width:120px;transform:rotate(-18deg)"><img src="assets/shell-15.webp" alt="" style="left:82%;top:8%;width:110px;transform:rotate(14deg)"><img src="assets/shell-27.webp" alt="" style="left:14%;top:62%;width:100px;transform:rotate(22deg)"><img src="assets/shell-07.webp" alt="" style="left:70%;top:58%;width:120px;transform:rotate(-10deg)"><img src="assets/shell-19.webp" alt="" style="left:42%;top:-6%;width:80px;transform:rotate(30deg)"><img src="assets/shell-35.webp" alt="" style="left:90%;top:70%;width:90px;transform:rotate(-24deg)"><img src="assets/shell-04.webp" alt="" style="left:-2%;top:78%;width:90px;transform:rotate(8deg)"><img src="assets/shell-29.webp" alt="" style="left:56%;top:84%;width:70px;transform:rotate(-30deg)"></div>
+  <div class="read">
+    <h2 id="w-title">What will I walk away with?</h2>
+    <p class="big">A sound understanding of what makes good copy, and a process to help you generate it.</p>
+    <div class="btn-row"><a class="btn" href="#signup">Join the workshop <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="band lav" aria-labelledby="a-title">
+  <div class="wrap card about">
+    <div class="frame"><img src="assets/sara.jpg" alt="Sara Peltz" width="560" height="560" loading="lazy"></div>
+    <div>
+      <h2 id="a-title">About Sara</h2>
+      <p class="role">Creative Marketer</p>
+      <p class="b">I started off as a secretary in a Sem, then I wrote 20k word articles for Zman magazine, then I did lots of copywriting, and eventually I burst through the door of online course launches.</p>
+      <p class="b">I teach people how to be the one creative marketer that small business owners rely upon for all their marketing needs and advice. I can't wait to teach you about copy, it's so fun and fascinating!</p>
+    </div>
+  </div>
+  <div class="btn-row"><a class="btn" href="#signup">Join Sara for the workshop <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a></div>
+</section>
+
+<footer>
+  <div class="wrap"><div class="logo">sara <span>peltz</span></div><div>© 2026 Sara Peltz · Trained Creatives. All rights reserved.</div></div>
+</footer>
+
+<script>
+{
+  const bar = document.getElementById('sticky');
+  const onScroll = () => bar.classList.toggle('on', scrollY > innerHeight * 0.7);
+  addEventListener('scroll', onScroll, { passive: true });
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('svg.pens').forEach(v => { v.pauseAnimations(); v.setCurrentTime(4); });
+  onScroll();
+}
+</script>
+
+<script>
+function ml_webform_success_50208048(){var $=ml_jQuery||jQuery;$('.ml-subscribe-form-50208048 .row-success').show();$('.ml-subscribe-form-50208048 .row-form').hide();}
+</script>
+<script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
+<script>fetch("https://assets.mailerlite.com/jsonp/1539684/forms/207466959021803281/takel")</script>
+</body>
+</html>
