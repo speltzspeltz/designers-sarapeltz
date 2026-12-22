@@ -455,5 +455,39 @@ function ml_webform_success_50208048(){var $=ml_jQuery||jQuery;$('.ml-subscribe-
 </script>
 <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v6332a7a4d14b62ac7a934a2e54b967a2" type="text/javascript"></script>
 <script>fetch("https://assets.mailerlite.com/jsonp/1539684/forms/207466959021803281/takel")</script>
+<script>
+/* backup sign-up: if MailerLite's script is blocked, send the form ourselves and show the thank-you message here */
+addEventListener('submit', async e => {
+  const f = e.target;
+  if (e.defaultPrevented || window.ml_jQuery || !f.matches('.ml-block-form')) return;
+  e.preventDefault();
+  const box = f.closest('.signup'), btns = f.querySelectorAll('button.primary');
+  let msg = box.querySelector('.signup-msg');
+  if (!msg) {
+    msg = document.createElement('p');
+    msg.className = 'signup-msg';
+    msg.setAttribute('role', 'alert');
+    msg.style.cssText = 'margin:10px 0 0;color:#A3123A;font-weight:600';
+    f.after(msg);
+  }
+  msg.textContent = '';
+  btns.forEach(b => b.disabled = true);
+  try {
+    const r = await (await fetch(f.action, { method: 'POST', body: new FormData(f) })).json();
+    if (r.success === true) {
+      box.querySelector('.row-success').style.display = 'block';
+      box.querySelector('.row-form').style.display = 'none';
+      box.querySelector('.consent').style.display = 'none';
+      return;
+    }
+    const errs = r.errors && r.errors.fields && r.errors.fields.email;
+    msg.textContent = (errs && errs[0]) || "That didn't go through. Please try again.";
+  } catch (_) {
+    msg.textContent = "That didn't go through. Please try again.";
+  } finally {
+    btns.forEach(b => b.disabled = false);
+  }
+});
+</script>
 </body>
 </html>
