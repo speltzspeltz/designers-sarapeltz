@@ -172,14 +172,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
 .video{position:relative;max-width:1000px;margin:36px auto 0;border-radius:36px;background:var(--grad);padding:6px;box-shadow:var(--shadow-soft)}
 .video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:30px;background:var(--violet-deep)}
 .yt{margin-top:16px;font-size:16px;color:var(--mute)}.yt a{color:inherit}
-.files{grid-template-columns:none}
+.files{grid-template-columns:none}.files .q.big h3{padding-right:0}
 .files .q{display:flex;flex-direction:column;align-items:flex-start}
 .files .q .btn{margin-top:auto}
 .files .q p{margin-bottom:20px}
-.files .cover{width:100%;border-radius:16px;margin-bottom:20px;box-shadow:var(--shadow-card)}
+.files .cover{display:block;width:100%;margin-bottom:20px}.files .cover img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:var(--shadow-card)}
 .course{text-align:center}.course h2,.course p{margin-inline:auto}.course .btn-row{justify-content:center}
 .purple.course .inner{padding:0}
-@media(min-width:768px){.files:has(.cover){grid-template-columns:none}.files .has{display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:36px;grid-template-rows:1fr auto auto auto 1fr;justify-items:start}.files .has .cover{grid-row:1/6;margin:0}.files .has>:not(.cover){grid-column:2}.files .has .num{align-self:end}.files .has .btn{margin:0;align-self:start}}
+@media(min-width:768px){.files:has(.cover){grid-template-columns:none}.files .has{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:36px;grid-template-rows:1fr auto auto auto 1fr;justify-items:start}.files .has .cover{grid-row:1/6;margin:0}.files .has>:not(.cover){grid-column:2}.files .has .num{align-self:end}.files .has .btn{margin:0;align-self:start}}
 @media(min-width:768px){.files:not(:has(.cover)){grid-template-columns:repeat(2,minmax(0,1fr))}.video{margin-top:44px}}
 </style>
 </head>
@@ -205,16 +205,16 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;
     <h2 id="f-title">Your workbook and slides</h2>
     <p class="lede">Keep them open while you watch.</p>
     <ul class="grid files">
-      <li class="q big has"><img class="cover" src="workbook-cover.png" alt="The Copywriting for designers workbook by Sara Peltz"><span class="num">1</span><h3>The workbook</h3><p>Forms, templates and a cheat sheet for every project. Type straight into it on screen, or print it.</p><a class="btn" href="copywriting-for-designers-workbook.pdf" download="Copywriting for designers workbook.pdf">Download the workbook <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
-<li class="q big"><span class="num">2</span><h3>The slides</h3><p>Everything shown on screen in the workshop.</p><a class="btn" href="https://drive.google.com/file/d/1ERscDtEffK9tELonyyMnCBnUvRK_oIuA/view" target="_blank" rel="noopener">Open the slides <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
+      <li class="q big has"><a class="cover" href="copywriting-for-designers-workbook.pdf" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="mockup-workbook.webp" alt="" width="960" height="720" loading="lazy"></a><span class="num">1</span><h3>The workbook</h3><p>Forms, templates and a cheat sheet for every project. Type straight into it on screen, or print it.</p><a class="btn" href="copywriting-for-designers-workbook.pdf" download="Copywriting for designers workbook.pdf">Download the workbook <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
+      <li class="q big has"><a class="cover" href="https://drive.google.com/file/d/1ERscDtEffK9tELonyyMnCBnUvRK_oIuA/view" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="mockup-slides.webp" alt="" width="960" height="720" loading="lazy"></a><span class="num">2</span><h3>The slides</h3><p>Everything shown on screen in the workshop.</p><a class="btn" href="https://drive.google.com/file/d/1ERscDtEffK9tELonyyMnCBnUvRK_oIuA/view" target="_blank" rel="noopener">Open the slides <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
     </ul>
   </div>
 </section>
 
 <section class="purple course" aria-labelledby="k-title">
   <div class="wrap inner">
-    <h2 id="k-title">Become the one creative marketer a business relies upon</h2>
-    <p>Learn the strategy, copy, design, video, tech and AI skills to take the whole project off their plate.</p>
+    <h2 id="k-title">Become the one creative marketer a small business relies upon, leading your team of bots.</h2>
+    <p>Learn the strategy, copy, design, video, tech and AI skills to take their whole marketing department off their plate.</p>
     <div class="btn-row"><a class="btn" href="https://multi-skilled-creative.sarapeltz.com/">Tell me about the course <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
   </div>
 </section>
