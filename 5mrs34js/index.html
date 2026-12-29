@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copywriting for designers: workshop recording</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#DBC4FD">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400&family=Manrope:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;
+--ink:#0B0E14;--primary:#7C52E0;--teal:#1A9994;--teal-deep:#0C4644;--violet:#431B83;--violet-deep:#341566;--peri:#C39DFB;
+--lav:#DBC4FD;--lav-ink:#27104C;--lav-mute:#4A3480;--tl:#ADEBE9;--tl-ink:#0A3D3B;--tl-mute:#1F5552;
+--grad:linear-gradient(95deg,var(--violet) 0%,var(--peri) 50%,var(--teal) 100%);
+--grad-deep:linear-gradient(95deg,var(--violet-deep),var(--violet) 55%,var(--teal-deep));
+--shadow-soft:0 20px 60px -20px rgb(67 27 131/.45);--shadow-card:0 12px 40px -16px rgb(0 0 0/.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;font:18px/1.6 Inter,system-ui,sans-serif;color:var(--lav-ink);background:var(--lav);overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:-.025em;margin:0}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+.band{padding:48px 20px}
+.lav{background:var(--lav);color:var(--lav-ink);--mute:var(--lav-mute)}
+.tl{background:var(--tl);color:var(--tl-ink);--mute:var(--tl-mute)}
+.wrap{max-width:1152px;margin-inline:auto}
+.read{max-width:896px;margin-inline:auto}
+.center{text-align:center}
+.grad-deep{padding-bottom:.15em;margin-bottom:-.15em;background:var(--grad-deep);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hand{font-family:Caveat,cursive;font-weight:400}
+.todo{display:inline-block;border:2px dashed var(--primary);border-radius:12px;padding:2px 12px;color:var(--primary);background:rgb(255 255 255/.55);font-weight:700}
+.btn-row{position:relative;z-index:1;display:flex;justify-content:center;margin-top:40px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:16px 32px;background:var(--grad);color:#fff;font:800 16px/1.2 Manrope,sans-serif;text-decoration:none;box-shadow:var(--shadow-card);text-shadow:0 1px 2px rgb(52 21 102/.45);text-align:center}
+.btn:hover{opacity:.9}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--violet-deep);outline-offset:4px}
+.btn svg{flex:none}
+
+/* sticky */
+.sticky{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px;background:rgb(219 196 253/.85);backdrop-filter:blur(10px);border-bottom:1px solid rgb(39 16 76/.12);transform:translateY(-100%);transition:transform .35s}
+.sticky.on{transform:none}
+.logo{font:800 18px Manrope,sans-serif;color:var(--lav-ink);text-decoration:none}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sticky .btn{padding:10px 20px;font-size:14px;box-shadow:none}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:40px 16px 24px}
+.hero::after{content:"";position:absolute;right:-96px;top:96px;width:320px;height:320px;border-radius:50%;background:rgb(26 153 148/.35);filter:blur(64px);pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.who{display:flex;justify-content:center;align-items:flex-start;gap:12px}
+.who figure{margin:0;width:150px;position:relative}
+.velvet{position:absolute;top:-22px;left:-34px;width:72px;height:auto;transform:rotate(-12deg);filter:drop-shadow(0 6px 8px rgb(52 21 102/.3));z-index:2}
+.frame{border-radius:40px;background:var(--grad);padding:6px;box-shadow:var(--shadow-soft);transform:rotate(-3deg)}
+.frame img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:35px}
+.who figcaption{margin-top:16px;font:700 18px Manrope,sans-serif}
+.who figcaption small{display:block;font:500 15px Inter,sans-serif;color:var(--mute)}
+.note{display:flex;flex-direction:column;align-items:center;padding-top:28px;transform:rotate(6deg)}
+.note span{font-size:28px;line-height:1}
+.note svg{width:96px;height:44px;transform:scaleX(-1)}
+h1{margin-top:12px;line-height:1.12;font-weight:900}
+h1 .l1{display:block;font-size:clamp(2.4rem,5.2vw,4.5rem)}
+h1 .l2{display:block;max-width:60rem;margin:16px auto 0;font-size:clamp(1.9rem,4.2vw,3.5rem);text-wrap:balance}
+.when{margin-top:28px;font:700 20px Manrope,sans-serif;color:var(--primary)}
+.signup{max-width:900px;margin:32px auto 16px}
+.form-slot{border:2px dashed var(--primary);border-radius:32px;background:rgb(255 255 255/.6);padding:28px 24px;color:var(--lav-mute);font-size:16px}
+.form-slot b{display:block;font:800 20px Manrope,sans-serif;color:var(--lav-ink);margin-bottom:4px}
+.consent{display:flex;gap:12px;align-items:flex-start;max-width:42rem;margin:12px auto 0;text-align:left;font-size:16px;cursor:pointer}
+.consent input{width:20px;height:20px;margin-top:4px;accent-color:var(--violet);flex:none}
+
+/* purple */
+.purple{position:relative;overflow:hidden;background:var(--violet-deep);color:var(--peri);padding:48px 24px}
+.purple h2{font-size:30px;line-height:1.15;max-width:48rem}
+.purple p{margin-top:24px;font-size:20px;max-width:46rem}
+.purple strong{color:#fff;font-weight:800}
+.what{margin:24px 0 0;padding:0;list-style:none;max-width:46rem;font-size:20px}
+.what li{position:relative;padding-left:32px;margin-top:12px}
+.what li::before{content:"";position:absolute;left:0;top:.5em;width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.purple .kicker{font:800 24px Manrope,sans-serif;color:var(--peri)}
+.purple .btn-row{justify-content:flex-start}
+.purple .inner{padding-bottom:300px}
+.pens{position:absolute;right:0;bottom:0;width:150px;height:300px;pointer-events:none}
+
+/* time */
+.hosts{background:var(--violet-deep);color:#fff;text-align:center;padding:14px 16px 16px}
+.hosts p{font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;opacity:.9;margin:0 0 10px}
+.host-logos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px 20px}
+.host-logos img{display:block;width:auto;height:auto}
+.h-catch{height:34px!important}.h-ally{height:20px!important}.h-juices{height:30px!important}
+@media(min-width:700px){.host-logos{gap:20px 40px}.h-catch{height:40px!important}.h-ally{height:24px!important}.h-juices{height:36px!important}}
+.time{padding:32px 24px}
+.time-row{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 48px;align-items:center}
+.time-row div{display:flex;gap:12px;align-items:center;font:800 22px Manrope,sans-serif}
+.time-row svg{color:var(--primary);flex:none}
+.time .sub{margin-top:16px;color:var(--mute);font-size:17px}
+.cheat{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;max-width:56rem;margin:32px auto 0;padding:0 20px;color:var(--lav-ink)}
+.cheat::before{content:"";position:absolute;inset:32px 0;border-radius:32px;background:var(--lav)}
+.cheat p{position:relative;font:700 18px/1.35 Manrope,sans-serif;text-align:left}
+.cheat p em{font-style:normal;color:var(--primary)}
+.paper{position:relative;width:112px;padding:12px 0}
+.paper .back{position:absolute;inset:16px 0 8px;transform:translateX(8px) rotate(6deg);border-radius:8px;background:rgb(195 157 251/.55)}
+.paper .sheet{position:relative;transform:rotate(-6deg);overflow:hidden;border-radius:8px;background:#fff;padding:14px 12px 10px;box-shadow:var(--shadow-card)}
+.sheet::before{content:"";position:absolute;inset:0 0 auto;height:8px;background:var(--grad)}
+.sheet h4{margin:2px 0 0;font:900 12px/1.1 Manrope,sans-serif;color:var(--primary)}
+.sheet .rule{width:32px;height:4px;border-radius:4px;background:var(--teal);margin:8px 0}
+.sheet .blk{border-radius:8px;background:rgb(219 196 253/.6);padding:5px;margin-top:6px}
+.sheet .blk i{display:block;height:4px;border-radius:4px;background:rgb(124 82 224/.2);margin-top:3px}
+.sheet .blk i:first-child{width:75%;background:rgb(124 82 224/.45);margin:0}
+
+/* cover card */
+.card{position:relative;overflow:hidden;border-radius:40px;background:#fff;padding:32px 24px;box-shadow:var(--shadow-card)}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--grad)}
+.card h2{color:var(--primary);font-size:30px;font-weight:900;text-align:center}
+.card .lede{text-align:center;color:var(--lav-mute);margin:12px auto 0;max-width:40rem}
+.grid{position:relative;z-index:1;list-style:none;padding:0;margin:32px 0 0;display:grid;gap:20px}
+.q{border-radius:32px;background:rgb(219 196 253/.45);padding:24px}
+.num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:var(--teal);color:#fff;font:800 16px Manrope,sans-serif;margin-bottom:16px}
+.q h3{font-size:22px;line-height:1.2}
+.q p{margin-top:8px;font:600 17px/1.55 Manrope,sans-serif;color:var(--lav-mute)}
+.q.big{background:var(--lav)}
+.q.wide{display:flex;flex-direction:column;justify-content:center}
+.felt{display:block;width:115%;max-width:none;height:auto;margin:-110px -24px -32px auto;position:relative;z-index:0}
+.subhead{margin-top:48px;text-align:center;font-size:24px;color:var(--lav-ink)}
+
+/* walk away */
+.walk{position:relative;overflow:hidden}.walk .read{position:relative;z-index:1}
+.bgshells img{position:absolute;height:auto;opacity:.22;pointer-events:none}
+.walk h2{font-size:30px;font-weight:900}
+.walk .big{margin-top:28px;font:600 24px/1.45 Manrope,sans-serif}
+.walk .big b{font-weight:900;color:var(--primary)}
+.walk .small{margin:20px auto 0;max-width:46rem;font-size:20px;color:var(--mute)}
+
+/* about */
+.about{display:grid;gap:28px;align-items:center}
+.about .frame{width:220px;margin-inline:auto;transform:rotate(3deg)}
+.about h2{font-size:30px;font-weight:900}
+.about .role{margin-top:6px;font:700 18px Manrope,sans-serif;color:var(--primary)}
+.about p.b{margin-top:16px;color:var(--lav-mute)}
+
+footer{padding:40px 20px;border-top:1px solid rgb(39 16 76/.12);background:var(--lav)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;font-size:14px;color:var(--lav-mute)}
+
+@media(min-width:768px){
+ body{font-size:20px}
+ .band,.purple{padding-block:64px}
+ .hero{padding:56px 24px 32px}
+ .who{gap:24px}.who figure{width:176px}.velvet{width:96px;top:-30px;left:-46px}
+ .note span{font-size:32px}.note svg{width:140px;height:64px}
+ .when{font-size:24px}
+ .purple h2,.card h2,.walk h2,.about h2{font-size:48px}
+ .purple{padding-inline:48px}.purple .inner{padding:0 220px 0 0}
+ .purple p,.what{font-size:24px}.purple .kicker{font-size:30px}
+ .pens{top:0;height:100%;width:340px;right:24px}
+ .time{padding-block:40px}.time-row div{font-size:28px}
+ .cheat{gap:40px;padding:0 48px}.cheat::before{inset:40px 0}.cheat p{font-size:24px}.paper{width:176px}
+ .sheet h4{font-size:16px}
+ .card{padding:48px}
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+ .felt{width:820px;margin:-400px -48px -48px auto}
+ .walk .big{font-size:30px}.walk .small{font-size:24px}
+ .about{grid-template-columns:auto minmax(0,1fr);gap:56px}
+ .about .frame{width:256px}
+ .btn{font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* recording page */
+.rec-hero .pill{display:block;width:fit-content;padding:12px 30px;border-radius:999px;background:var(--grad);color:#fff;text-shadow:0 1px 4px rgb(39 16 76/.75);font:800 20px/1.3 Manrope,sans-serif;box-shadow:var(--shadow-soft)}
+.rec-hero{padding-bottom:56px}
+.rec-hero .pill{margin:0 auto 20px}
+.rec-hero .crew+.pill{margin-top:20px}
+.rec-hero h1{margin-top:0}
+.video{position:relative;max-width:1000px;margin:36px auto 0;border-radius:36px;background:var(--grad);padding:6px;box-shadow:var(--shadow-soft)}
+.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:30px;background:var(--violet-deep)}
+.yt{margin-top:16px;font-size:16px;color:var(--mute)}.yt a{color:inherit}
+.files{grid-template-columns:none}
+.files .q{display:flex;flex-direction:column;align-items:flex-start}
+.files .q .btn{margin-top:auto}
+.files .q p{margin-bottom:20px}
+.files .cover{width:100%;border-radius:16px;margin-bottom:20px;box-shadow:var(--shadow-card)}
+.course{text-align:center}.course h2,.course p{margin-inline:auto}.course .btn-row{justify-content:center}
+.purple.course .inner{padding:0}
+@media(min-width:768px){.files:has(.cover){grid-template-columns:none}.files .has{display:grid;grid-template-columns:240px minmax(0,1fr);column-gap:36px;grid-template-rows:1fr auto auto auto 1fr;justify-items:start}.files .has .cover{grid-row:1/6;margin:0}.files .has>:not(.cover){grid-column:2}.files .has .num{align-self:end}.files .has .btn{margin:0;align-self:start}}
+@media(min-width:768px){.files:not(:has(.cover)){grid-template-columns:repeat(2,minmax(0,1fr))}.video{margin-top:44px}}
+</style>
+</head>
+<body id="top">
+<div class="hosts" role="note">
+  <p>Hosted by Miri Miller of Catch Branding, Design Ally and Marketing Juices</p>
+  <div class="host-logos">
+    <img src="/assets/logo-catch-w.webp" alt="Catch Branding" class="h-catch" width="240" height="240">
+    <img src="/assets/logo-design-ally-w.webp" alt="Design Ally" class="h-ally" width="861" height="189">
+    <img src="/assets/logo-juices-w.webp" alt="Marketing Juices" class="h-juices" width="597" height="240">
+  </div>
+</div>
+<section class="hero rec-hero lav center">
+  
+  <p class="pill">Workshop recording</p>
+  <h1><span class="l1 grad-deep">Copywriting for designers</span></h1>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Vm-Z3SaoK7k?rel=0" title="Copywriting for designers: workshop recording" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+  <p class="yt">Video not playing? <a href="https://youtu.be/Vm-Z3SaoK7k" target="_blank" rel="noopener">Watch it on YouTube</a></p>
+</section>
+
+<section class="band tl" aria-labelledby="f-title">
+  <div class="wrap card">
+    <h2 id="f-title">Your workbook and slides</h2>
+    <p class="lede">Keep them open while you watch.</p>
+    <ul class="grid files">
+      <li class="q big has"><img class="cover" src="workbook-cover.png" alt="The Copywriting for designers workbook by Sara Peltz"><span class="num">1</span><h3>The workbook</h3><p>Forms, templates and a cheat sheet for every project. Type straight into it on screen, or print it.</p><a class="btn" href="copywriting-for-designers-workbook.pdf" download="Copywriting for designers workbook.pdf">Download the workbook <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
+<li class="q big"><span class="num">2</span><h3>The slides</h3><p>Everything shown on screen in the workshop.</p><a class="btn" href="https://drive.google.com/file/d/1ERscDtEffK9tELonyyMnCBnUvRK_oIuA/view" target="_blank" rel="noopener">Open the slides <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="purple course" aria-labelledby="k-title">
+  <div class="wrap inner">
+    <h2 id="k-title">Become the one creative marketer a business relies upon</h2>
+    <p>Learn the strategy, copy, design, video, tech and AI skills to take the whole project off their plate.</p>
+    <div class="btn-row"><a class="btn" href="https://multi-skilled-creative.sarapeltz.com/">Tell me about the course <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><div class="logo">sara <span>peltz</span></div><div>Questions? Please email Sara at <a href="mailto:speltz@sarapeltz.com" style="color:inherit;text-decoration:underline">speltz@sarapeltz.com</a></div><div>© 2026 Sara Peltz · Trained Creatives. All rights reserved.</div></div>
+</footer>
+</body>
+</html>
